@@ -8,7 +8,7 @@ The workbook must contain these columns in this exact order:
 2. `question`
 3. `capability(难度)`
 4. `reference（参考答案）`
-5. Nine model groups in the order DeepSeek V3.2, DeepSeek V4 Pro, Doubao, Kimi, Hunyuan, Qwen, Gemini, GPT, Local. Each group contains `_answer`, `_judge原因`, and `_score`.
+5. Model groups use one of the supported profiles: the current 28-column profile has eight groups (DeepSeek V3.2, DeepSeek V4 Pro, Doubao, Kimi, Hunyuan Hy3 Preview, Qwen, Gemini, GPT); the legacy 31-column profile adds Local vLLM and uses the legacy Hunyuan name. Each group contains `_answer`, `_judge原因`, and `_score`.
 
 The complete canonical header is embedded in `scripts/audit_dataset.py`.
 
