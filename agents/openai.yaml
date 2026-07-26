@@ -1,0 +1,4 @@
+interface:
+  display_name: "藏文双语数据集检查"
+  short_description: "检查格式、完整性、绝对与相对难度、评分分歧和藏文翻译"
+  default_prompt: "Use $audit-tibetan-dataset to audit this Chinese-Tibetan dataset, including absolute and relative score-based difficulty checks when model scores are present, and produce an HTML quality report."
